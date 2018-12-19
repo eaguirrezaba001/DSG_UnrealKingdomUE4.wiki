@@ -5,13 +5,13 @@ SuperMario 3D game made with UnrealEngine4 for DSG signature
 
 
 Tipo de juego: Super Mario 64
-VersiÃ³n del engine: 4.15.3 
+Versión del engine: 4.15.3 
 
 [Funcionalidad del juego]
 
 Pantalla de inicio. 
 
-El personaje nace en un punto concreto del mapa, el objetivo es conseguir todas las monedas y entrar al castillo (el castillo estarÃ¡ cerrado mientras que todas las monedas no esten recogidas). El personaje tiene un tiempo de 500 segundos. 
+El personaje nace en un punto concreto del mapa, el objetivo es conseguir todas las monedas y entrar al castillo (el castillo estará cerrado mientras que todas las monedas no esten recogidas). El personaje tiene un tiempo de 500 segundos. 
 
 Hay zonas que son peligrosas (lava, agua, vacio...). 
 
@@ -28,15 +28,15 @@ Pantalla fin y pantalla game over.
 - Crear el personaje
 - Crear los enemigos
 - Crear los coins en el mundo
-- Definir los mÃ©todos/acciones del personaje (moverse, saltar, pararse, Â¿disparo?)
-- definir los mÃ©todos/acciones de los enemigos
+- Definir los métodos/acciones del personaje (moverse, saltar, pararse, ¿disparo?)
+- definir los métodos/acciones de los enemigos
 - Crear la condicion de "puerta cerrada mientras existan monedas en el mundo".
 - Sonidos
 - Musica de fondo
 
 [Objetivos secundarios]
-- Presentacion del mundo (una cÃ¡mara que te muestre cÃ³mo es el nivel).
-- CinemÃ¡tica del fin del juego, cuando se abre la puerta del castillo y ocurre algo (la princesa baila breakdance).
+- Presentacion del mundo (una cámara que te muestre cómo es el nivel).
+- Cinemática del fin del juego, cuando se abre la puerta del castillo y ocurre algo (la princesa baila breakdance).
 - mario sin bigote, con el peto de otro color. 
 - efectos en acciones (levantar polvo cuando se mueve, brillo de monedas...)
 - Easter Eggs
